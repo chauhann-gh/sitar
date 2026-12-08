@@ -1,4 +1,4 @@
-/* General page styling */
+/* ---------- General ---------- */
 
 body {
     margin: 0;
@@ -7,148 +7,35 @@ body {
     background: #ffffff;
 }
 
-/* Header */
-
-/* header {
-    background: #D7FF00;
-    padding: 20px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-} */
+/* ---------- Header ---------- */
 
 header {
-
     background: #D7FF00;
-
     padding: 30px;
-
-    box-shadow:
-        0 2px 10px rgba(0,0,0,0.1);
-
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
-/* Main heading */
+/* ---------- Navigation ---------- */
 
-header h1 {
-    margin: 0;
-}
-
-/* Navigation */
-
-/* nav {
-    margin-top: 15px;
+nav {
+    margin-top: 20px;
 }
 
 nav a {
     text-decoration: none;
     color: #222222;
-    margin-right: 20px;
     font-weight: bold;
-    cursor: pointer;
-}
-
-nav a:hover {
-    color: #666666;
-} */
-
-nav {
-
-    margin-top: 20px;
-
-}
-
-nav a {
-
-    text-decoration: none;
-
-    color: #222;
-
-    font-weight: bold;
-
     margin-right: 25px;
-
     padding: 10px 15px;
-
     border-radius: 20px;
-
     transition: 0.3s;
-
 }
 
 nav a:hover {
-
     background: white;
-
 }
 
-.signature {
-  font-family: "Italianno", cursive;
-  font-size: 2.5rem;
-  color: #88aa00;
-}
-
-
-/* Hero section */
-
-.hero {
-    padding: 60px 40px;
-}
-
-.hero h2 {
-    font-size: 1.5rem;
-}
-
-.hero p {
-    max-width: 600px;
-    line-height: 1.6;
-}
-
-.quote {
-
-    max-width: 1000px;
-
-    margin: 60px auto;
-
-    text-align: center;
-
-    font-size: 1.0rem;
-
-    color: #666;
-
-    font-style: italic;
-
-}
-
-
-
-/* Button */
-
-button {
-
-    background: #D7FF00;
-
-    color: #222;
-
-    border: none;
-
-    padding: 15px 30px;
-
-    font-size: 1rem;
-
-    border-radius: 30px;
-
-    cursor: pointer;
-
-    transition: 0.3s;
-}
-
-button:hover {
-
-    background: #BEEA00;
-
-    transform: translateY(-2px);
-
-}
-
+/* ---------- Hero Section ---------- */
 
 .hero {
     display: flex;
@@ -157,21 +44,13 @@ button:hover {
 
     gap: 60px;
 
-    /* padding: 80px 60px; */
     padding: 60px;
 
     max-width: 1200px;
-    /* margin: auto; */
     margin: 40px auto;
 
-    /* border: 2px dashed red; */
-
     background: #f8f8f8;
-
     border-radius: 30px;
-
-
-
 }
 
 .hero-text {
@@ -183,114 +62,73 @@ button:hover {
 }
 
 .hero-image img {
-
     width: 100%;
     max-width: 450px;
 
     border-radius: 30px;
 
     box-shadow:
-        0 15px 30px rgba(0,0,0,0.15);
-
+        0 15px 30px rgba(0, 0, 0, 0.15);
 }
 
-.subtitle {
-
-    font-size: 1.2rem;
-
-    color: #555;
-
-    line-height: 1.8;
-}
-
-.biography {
-
-    background: #f8f8f8;
-
-    border-radius: 30px;
-
-    max-width: 1100px;
-
-    margin: 60px auto;
-
-    padding: 40px;
-
-}
-
-
-.videos {
-
-    background: #f8f8f8;
-
-    border-radius: 30px;
-
-    padding: 50px;
-
-    max-width: 1100px;
-
-    margin: 40px auto;
-}
-
-.gallery {
-
-    background: #f8f8f8;
-
-    border-radius: 30px;
-
-    padding: 50px;
-
-    max-width: 1100px;
-
-    margin: 40px auto;
-}
-
-
-footer {
-
-    text-align: center;
-
-    padding: 40px;
-
-    color: #777;
-
-}
+/* ---------- Text Styling ---------- */
 
 .artist-name {
-
     color: #88aa00;
-
-    margin-top: -10px;
-
     font-size: 2.5rem;
 
+    margin-top: 0;
     margin-bottom: 30px;
-
-
-
 }
+
+.signature {
+    font-family: "Italianno", cursive;
+    font-size: 2.5rem;
+    color: #88aa00;
+
+    line-height: 1.2;
+}
+
+.quote {
+    max-width: 600px;
+
+    font-size: 1rem;
+    font-style: italic;
+
+    color: #666666;
+
+    line-height: 1.6;
+}
+
+/* ---------- Email Image ---------- */
+
+.email-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #777777;
+}
+
+/* ---------- Mobile ---------- */
 
 @media (max-width: 768px) {
 
     .hero {
-
         flex-direction: column;
-
         text-align: center;
-
         padding: 40px 20px;
-
     }
 
-
-
     nav a {
-
         display: block;
-
         margin: 10px 0;
+    }
 
-
-
-
-}
 }
